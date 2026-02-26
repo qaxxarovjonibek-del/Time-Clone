@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+    <div class="tabs">
+        <button onclick="setTimer(25)">Pomodoro</button>
+        <button onclick="setTimer(15)">Short Break</button>
+        <button onclick="setTimer(5)">Long Break</button>
+    </div>
+
+    <div class="timer" id="timer">25:00</div>
+
+    <button class="main-btn" onclick="startTimer()">START</button>
+    <button class="main-btn" onclick="pauseTimer()" id="pauseBtn">PAUSE</button>
+    <button class="main-btn" onclick="resetTimer()">RESET</button>
+
+    <script src="./script.js"></script>
+</div>
+</body>
+</html>
